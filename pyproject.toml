@@ -1,0 +1,24 @@
+[project]
+name = "upworkbot"
+version = "0.1.0"
+description = "Automated Upwork writing job pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "python-telegram-bot>=20.0",
+    "playwright>=1.40",
+    "aiosqlite>=0.19",
+    "pydantic-settings>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

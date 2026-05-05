@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+.env.example
+upworkbot.db
+upworkbot.log
+*.log
+bot_stdout.log
+bot_stderr.log
+~/.upworkbot/
+state.json
+.claude/
